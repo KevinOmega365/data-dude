@@ -19,10 +19,14 @@ A spec, ready for `/to-tickets`, for the first **Lab** and the pattern later lab
 
 ## Decisions so far
 
+- [What does the SSB catalogue API give us, and what are its limits?](issues/01-ssb-catalogue-api.md): one small request returns all 7,847 tables with their paths, just over half of them discontinued; the subject tree has to be rebuilt from the paths.
+- [How do Postgres, DuckDB and Parquet fit with dbt and Observable in kind?](issues/02-storage-options.md): all are workable; Postgres teaches the most Kubernetes, DuckDB is the smallest setup, and Parquet is the simplest hand-off to Observable Framework.
+- [How do dbt and Observable Framework run in a cluster?](issues/03-dbt-and-observable-in-a-cluster.md): both run as Jobs and nginx serves the built site; dbt needs a pinned, open-source version, and Observable Framework is supported but no longer the maintainers' focus.
+
 ## Not yet specified
 
 - The dbt models: how tables, paths and subjects are shaped, given that one table sits under several paths. Depends on the storage choice and on what the overview shows.
-- The day-to-day development loop: how you change one step and see the result quickly when everything runs in kind.
+- The day-to-day development loop: how you change one step and see the result quickly when everything runs in kind. Observable Framework caches data loader output, so new dbt results stay hidden until that cache is cleared.
 - The onboarding text: what the reader does, sees and learns, and in what order.
 - Testing: what is checked, and where.
 - Laptop budget: how much memory and disk the whole lab may use.

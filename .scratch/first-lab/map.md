@@ -28,10 +28,10 @@ A spec, ready for `/to-tickets`, for the first **Lab**: one end-to-end path from
 - [Which storage does the first lab use, and for what?](issues/05-storage-choice.md): Postgres 18 only, holding raw pages and dbt's results; dbt Core v1 pinned to 1.12; the page is built from JSON exported at build time.
 - [What should the overview of SSB look like?](issues/06-overview-look.md): a zoomable treemap with a table list, plus a panel showing every place a table is filed; tables are counted by path, once per folder; D3 does the treemap only.
 - [How do the steps run and hand over to each other in kind?](issues/07-running-the-steps.md): three Jobs started with plain `kubectl` that fail fast and hand over through Postgres; nginx serves the built site from a shared volume, reached with port-forward.
+- [What does the first lab look like in the repo, and how do you start it?](issues/08-lab-layout.md): `labs/ssb-overview/` with one folder per part, in namespace `ssb-overview` of a kind cluster `data-dude`; needs only Git, Docker, kind and kubectl, and can be paused or fully removed.
 
 ## Not yet specified
 
-- The onboarding text: what the reader does, sees and learns, and in what order.
 - Testing: what is checked, and where.
 - Laptop budget: how much memory and disk the whole lab may use.
 

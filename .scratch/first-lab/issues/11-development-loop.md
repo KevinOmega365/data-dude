@@ -18,3 +18,7 @@ Raised by [How do the steps run and hand over to each other in kind?](07-running
 
 - Can a step also be run directly on the laptop, for example Observable Framework's preview, and how does it reach Postgres in the cluster?
 - Framework reuses cached loader output. Each Job starts with a fresh container, so this only matters if the cache is copied into the image or the page is previewed on the laptop. How do we prevent it there?
+
+Raised by [What does the first lab look like in the repo, and how do you start it?](08-lab-layout.md):
+
+- What are the exact build and load commands for each Step's image, and which image names does the clean-up command remove? They have to work unchanged in PowerShell and Bash, from `labs/ssb-overview/`.

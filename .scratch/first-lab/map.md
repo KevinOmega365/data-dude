@@ -31,6 +31,7 @@ A spec, ready for `/to-tickets`, for the first **Lab**: one end-to-end path from
 - [What does the first lab look like in the repo, and how do you start it?](issues/08-lab-layout.md): `labs/ssb-overview/` with one folder per part, in namespace `ssb-overview` of a kind cluster `data-dude`; needs only Git, Docker, kind and kubectl, and can be paused or fully removed.
 - [Which dbt models turn the raw pages into what the overview needs?](issues/10-dbt-models.md): one cleaning model and four final ones (SSB tables, their Paths, the tree of Paths with counts, and the catalogue with its fetch time); a Path is identified by its folder IDs joined with slashes; a small set of dbt tests.
 - [How do you change one step and see the result quickly?](issues/11-development-loop.md): rebuild, load and rerun the Job with the same plain commands and a fixed `dev` tag; the page also has an optional live preview on the laptop, which clears its cache at every start.
+- [What is tested beyond dbt, and how are the tests run?](issues/13-testing-beyond-dbt.md): a few tests of the fetch rules and the page's data logic, run with one Docker command per image; a person checks the whole lab by following the README; no GitHub Actions.
 
 ## Not yet specified
 

@@ -16,3 +16,4 @@ Earlier answers already promise that the text covers:
 - A Secret is only encoded by default, Postgres reads the password only when its volume is first set up, and the shared site volume works because kind has one node ([running the steps](07-running-the-steps.md)).
 - The tested kind version, pausing, and what clean-up leaves behind ([lab layout](08-lab-layout.md)).
 - Forgetting to load a changed image runs old code, real deployments use a unique tag per version, the `kind load` workaround, and the optional page preview ([development loop](11-development-loop.md)).
+- Testing a changed Step before loading it, and that real deployments often leave tests out of the image ([testing](13-testing-beyond-dbt.md)).

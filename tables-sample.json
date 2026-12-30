@@ -1,0 +1,1863 @@
+{
+    "language": "en",
+    "tables": [
+        {
+            "id": "10206",
+            "label": "10206: Area of agricultural properties, by area classification (M) 2015-2025",
+            "description": "",
+            "sortCode": "0000000009",
+            "updated": "2026-06-11T06:00:00Z",
+            "firstPeriod": "2015",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "region",
+                "area classification",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ],
+                [
+                    {
+                        "id": "bb",
+                        "label": "Construction, housing and property",
+                        "sortCode": "Construction, housing and property"
+                    },
+                    {
+                        "id": "bb03",
+                        "label": "Property",
+                        "sortCode": "Property"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/10206?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/10206?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/10206/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/10206/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "07056",
+            "label": "07056: Buildings on agricultural and forestry properties (C) 2007-2025",
+            "description": "",
+            "sortCode": "0000000010",
+            "updated": "2026-06-11T06:00:00Z",
+            "firstPeriod": "2007",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "region",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ],
+                [
+                    {
+                        "id": "bb",
+                        "label": "Construction, housing and property",
+                        "sortCode": "Construction, housing and property"
+                    },
+                    {
+                        "id": "bb03",
+                        "label": "Property",
+                        "sortCode": "Property"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/07056?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/07056?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/07056/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/07056/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "06521",
+            "label": "06521: Buildings on agricultural and forestry properties (M) 2006-2025",
+            "description": "",
+            "sortCode": "0000000020",
+            "updated": "2026-06-11T06:00:00Z",
+            "firstPeriod": "2006",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "region",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ],
+                [
+                    {
+                        "id": "bb",
+                        "label": "Construction, housing and property",
+                        "sortCode": "Construction, housing and property"
+                    },
+                    {
+                        "id": "bb03",
+                        "label": "Property",
+                        "sortCode": "Property"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06521?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06521?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06521/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06521/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "06527",
+            "label": "06527: Buildings on forestry and agricultural properties, by size of agricultural area 2006-2025",
+            "description": "",
+            "sortCode": "0000000030",
+            "updated": "2026-06-11T06:00:00Z",
+            "firstPeriod": "2006",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "agricultural area in use",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ],
+                [
+                    {
+                        "id": "bb",
+                        "label": "Construction, housing and property",
+                        "sortCode": "Construction, housing and property"
+                    },
+                    {
+                        "id": "bb03",
+                        "label": "Property",
+                        "sortCode": "Property"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06527?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06527?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06527/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06527/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "06529",
+            "label": "06529: Buildings on forestry and agricultural properties, by productive forest area 2006-2025",
+            "description": "",
+            "sortCode": "0000000040",
+            "updated": "2026-06-11T06:00:00Z",
+            "firstPeriod": "2006",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "size of area",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ],
+                [
+                    {
+                        "id": "bb",
+                        "label": "Construction, housing and property",
+                        "sortCode": "Construction, housing and property"
+                    },
+                    {
+                        "id": "bb03",
+                        "label": "Property",
+                        "sortCode": "Property"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06529?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06529?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06529/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06529/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "06544",
+            "label": "06544: Buildings on forestry and agricultural properties, by inhabitation 2006-2025",
+            "description": "",
+            "sortCode": "0000000050",
+            "updated": "2026-06-11T06:00:00Z",
+            "firstPeriod": "2006",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "resident",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ],
+                [
+                    {
+                        "id": "bb",
+                        "label": "Construction, housing and property",
+                        "sortCode": "Construction, housing and property"
+                    },
+                    {
+                        "id": "bb03",
+                        "label": "Property",
+                        "sortCode": "Property"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06544?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06544?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06544/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06544/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "08087",
+            "label": "08087: Agricultural and forestry properties, by the municipalities number of inhabitants 2008-2025",
+            "description": "",
+            "sortCode": "0000000060",
+            "updated": "2026-06-11T06:00:00Z",
+            "firstPeriod": "2008",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "size of municipalities",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ],
+                [
+                    {
+                        "id": "bb",
+                        "label": "Construction, housing and property",
+                        "sortCode": "Construction, housing and property"
+                    },
+                    {
+                        "id": "bb03",
+                        "label": "Property",
+                        "sortCode": "Property"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/08087?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/08087?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/08087/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/08087/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "06543",
+            "label": "06543: Agricultural and forestry properties, buildings and inhabitation, by agricultural activity 2006-2025",
+            "description": "",
+            "sortCode": "0000000070",
+            "updated": "2026-06-11T06:00:00Z",
+            "firstPeriod": "2006",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "agricultural activity",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ],
+                [
+                    {
+                        "id": "bb",
+                        "label": "Construction, housing and property",
+                        "sortCode": "Construction, housing and property"
+                    },
+                    {
+                        "id": "bb03",
+                        "label": "Property",
+                        "sortCode": "Property"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06543?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06543?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06543/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06543/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "07057",
+            "label": "07057: Agricultural and forestry properties, buildings and inhabitation (C) 2007-2025",
+            "description": "",
+            "sortCode": "0000000080",
+            "updated": "2026-06-11T06:00:00Z",
+            "firstPeriod": "2007",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "region",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ],
+                [
+                    {
+                        "id": "bb",
+                        "label": "Construction, housing and property",
+                        "sortCode": "Construction, housing and property"
+                    },
+                    {
+                        "id": "bb03",
+                        "label": "Property",
+                        "sortCode": "Property"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/07057?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/07057?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/07057/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/07057/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "06520",
+            "label": "06520: Agricultural and forestry properties, buildings and inhabitation (M) 2006-2025",
+            "description": "",
+            "sortCode": "0000000090",
+            "updated": "2026-06-11T06:00:00Z",
+            "firstPeriod": "2006",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "region",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ],
+                [
+                    {
+                        "id": "bb",
+                        "label": "Construction, housing and property",
+                        "sortCode": "Construction, housing and property"
+                    },
+                    {
+                        "id": "bb03",
+                        "label": "Property",
+                        "sortCode": "Property"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06520?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06520?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06520/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06520/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "06526",
+            "label": "06526: Agricultural and forestry properties, buildings and inhabitation, by size of agricultural area 2006-2025",
+            "description": "",
+            "sortCode": "0000000100",
+            "updated": "2026-06-11T06:00:00Z",
+            "firstPeriod": "2006",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "agricultural area in use",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ],
+                [
+                    {
+                        "id": "bb",
+                        "label": "Construction, housing and property",
+                        "sortCode": "Construction, housing and property"
+                    },
+                    {
+                        "id": "bb03",
+                        "label": "Property",
+                        "sortCode": "Property"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06526?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06526?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06526/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06526/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "06528",
+            "label": "06528: Agricultural and forestry properties, buildings and inhabitation, by productive forest area 2006-2025",
+            "description": "",
+            "sortCode": "0000000110",
+            "updated": "2026-06-11T06:00:00Z",
+            "firstPeriod": "2006",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "size of area",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ],
+                [
+                    {
+                        "id": "bb",
+                        "label": "Construction, housing and property",
+                        "sortCode": "Construction, housing and property"
+                    },
+                    {
+                        "id": "bb03",
+                        "label": "Property",
+                        "sortCode": "Property"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06528?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06528?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06528/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06528/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "06542",
+            "label": "06542: Agricultural and forestry properties, buildings and inhabitation, by ownership 2006-2025",
+            "description": "",
+            "sortCode": "0000000120",
+            "updated": "2026-06-11T06:00:00Z",
+            "firstPeriod": "2006",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "ownership",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ],
+                [
+                    {
+                        "id": "bb",
+                        "label": "Construction, housing and property",
+                        "sortCode": "Construction, housing and property"
+                    },
+                    {
+                        "id": "bb03",
+                        "label": "Property",
+                        "sortCode": "Property"
+                    },
+                    {
+                        "id": "laeiby",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06542?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06542?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06542/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06542/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "06194",
+            "label": "06194: Agricultural area transferred to non-agricultural uses under the provision of the Land Act and The Planning and Building Act (M) 2005-2025",
+            "description": "",
+            "sortCode": "0000000040",
+            "updated": "2026-06-15T06:00:00Z",
+            "firstPeriod": "2005",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "region",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "div_kofola_mappe",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "0000000040"
+                    }
+                ],
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js04",
+                        "label": "Agriculture",
+                        "sortCode": "Agriculture"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "div_kofola_mappe",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "0000000040"
+                    }
+                ],
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js07",
+                        "label": "Forestry",
+                        "sortCode": "Forestry"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "div_kofola_mappe",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "0000000040"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06194?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06194?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06194/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/06194/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "07903",
+            "label": "07903: Agricultural area transferred to non-agricultural uses (M) 2005-2025",
+            "description": "",
+            "sortCode": "0000000060",
+            "updated": "2026-06-15T06:00:00Z",
+            "firstPeriod": "2005",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "region",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "div_kofola_mappe",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "0000000040"
+                    }
+                ],
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js04",
+                        "label": "Agriculture",
+                        "sortCode": "Agriculture"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "div_kofola_mappe",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "0000000040"
+                    }
+                ],
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js07",
+                        "label": "Forestry",
+                        "sortCode": "Forestry"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "div_kofola_mappe",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "0000000040"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/07903?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/07903?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/07903/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/07903/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "08123",
+            "label": "08123: Land reclamation (M) 2005-2025",
+            "description": "",
+            "sortCode": "0000000070",
+            "updated": "2026-06-15T06:00:00Z",
+            "firstPeriod": "2005",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "region",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "div_kofola_mappe",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "0000000040"
+                    }
+                ],
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js04",
+                        "label": "Agriculture",
+                        "sortCode": "Agriculture"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "div_kofola_mappe",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "0000000040"
+                    }
+                ],
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js07",
+                        "label": "Forestry",
+                        "sortCode": "Forestry"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "div_kofola_mappe",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "0000000040"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/08123?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/08123?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/08123/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/08123/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "11950",
+            "label": "11950: Selected key figures for agriculture (M) 2015-2025",
+            "description": "",
+            "sortCode": "0000000605",
+            "updated": "2026-06-15T06:00:00Z",
+            "firstPeriod": "2015",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "region",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "SBMENU5940",
+                        "label": "KOSTRA ",
+                        "sortCode": "0000000600"
+                    }
+                ],
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js04",
+                        "label": "Agriculture",
+                        "sortCode": "Agriculture"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "SBMENU5940",
+                        "label": "KOSTRA ",
+                        "sortCode": "0000000600"
+                    }
+                ],
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js07",
+                        "label": "Forestry",
+                        "sortCode": "Forestry"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "SBMENU5940",
+                        "label": "KOSTRA ",
+                        "sortCode": "0000000600"
+                    }
+                ],
+                [
+                    {
+                        "id": "os",
+                        "label": "Public sector",
+                        "sortCode": "Public sector"
+                    },
+                    {
+                        "id": "os01",
+                        "label": "KOSTRA - Municipality-State-Reporting",
+                        "sortCode": "KOSTRA - Municipality-State-Reporting"
+                    },
+                    {
+                        "id": "kostrahoved",
+                        "label": "KOSTRA",
+                        "sortCode": "KOSTRA"
+                    },
+                    {
+                        "id": "SBMENU10421",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "0000810000"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/11950?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/11950?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/11950/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/11950/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "11921",
+            "label": "11921: Areas for land reclamation  (M) 2015-2025",
+            "description": "",
+            "sortCode": "0000000610",
+            "updated": "2026-06-15T06:00:00Z",
+            "firstPeriod": "2015",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "region",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "SBMENU5940",
+                        "label": "KOSTRA ",
+                        "sortCode": "0000000600"
+                    }
+                ],
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js04",
+                        "label": "Agriculture",
+                        "sortCode": "Agriculture"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "SBMENU5940",
+                        "label": "KOSTRA ",
+                        "sortCode": "0000000600"
+                    }
+                ],
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js07",
+                        "label": "Forestry",
+                        "sortCode": "Forestry"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "SBMENU5940",
+                        "label": "KOSTRA ",
+                        "sortCode": "0000000600"
+                    }
+                ],
+                [
+                    {
+                        "id": "os",
+                        "label": "Public sector",
+                        "sortCode": "Public sector"
+                    },
+                    {
+                        "id": "os01",
+                        "label": "KOSTRA - Municipality-State-Reporting",
+                        "sortCode": "KOSTRA - Municipality-State-Reporting"
+                    },
+                    {
+                        "id": "kostrahoved",
+                        "label": "KOSTRA",
+                        "sortCode": "KOSTRA"
+                    },
+                    {
+                        "id": "SBMENU10421",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "0000810000"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/11921?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/11921?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/11921/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/11921/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "11781",
+            "label": "11781: Applications for land reclamation  (M) 2015-2025",
+            "description": "",
+            "sortCode": "0000000620",
+            "updated": "2026-06-15T06:00:00Z",
+            "firstPeriod": "2015",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "region",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "SBMENU5940",
+                        "label": "KOSTRA ",
+                        "sortCode": "0000000600"
+                    }
+                ],
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js04",
+                        "label": "Agriculture",
+                        "sortCode": "Agriculture"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "SBMENU5940",
+                        "label": "KOSTRA ",
+                        "sortCode": "0000000600"
+                    }
+                ],
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js07",
+                        "label": "Forestry",
+                        "sortCode": "Forestry"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "SBMENU5940",
+                        "label": "KOSTRA ",
+                        "sortCode": "0000000600"
+                    }
+                ],
+                [
+                    {
+                        "id": "os",
+                        "label": "Public sector",
+                        "sortCode": "Public sector"
+                    },
+                    {
+                        "id": "os01",
+                        "label": "KOSTRA - Municipality-State-Reporting",
+                        "sortCode": "KOSTRA - Municipality-State-Reporting"
+                    },
+                    {
+                        "id": "kostrahoved",
+                        "label": "KOSTRA",
+                        "sortCode": "KOSTRA"
+                    },
+                    {
+                        "id": "SBMENU10421",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "0000810000"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/11781?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/11781?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/11781/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/11781/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        },
+        {
+            "id": "14733",
+            "label": "14733: Reclamation of petland (M) 2021-2025",
+            "description": "",
+            "sortCode": "0000000622",
+            "updated": "2026-06-15T06:00:00Z",
+            "firstPeriod": "2021",
+            "lastPeriod": "2025",
+            "category": "public",
+            "variableNames": [
+                "region",
+                "contents",
+                "year"
+            ],
+            "source": "Statistics Norway",
+            "subjectCode": "js",
+            "timeUnit": "Annual",
+            "paths": [
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js05",
+                        "label": "Agricultural properties",
+                        "sortCode": "Agricultural properties"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "SBMENU5940",
+                        "label": "KOSTRA ",
+                        "sortCode": "0000000600"
+                    }
+                ],
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js04",
+                        "label": "Agriculture",
+                        "sortCode": "Agriculture"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "SBMENU5940",
+                        "label": "KOSTRA ",
+                        "sortCode": "0000000600"
+                    }
+                ],
+                [
+                    {
+                        "id": "js",
+                        "label": "Agriculture, forestry, hunting and fishing",
+                        "sortCode": "Agriculture, forestry, hunting and fishing"
+                    },
+                    {
+                        "id": "js07",
+                        "label": "Forestry",
+                        "sortCode": "Forestry"
+                    },
+                    {
+                        "id": "kofola",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "Local administration of agricultural areas"
+                    },
+                    {
+                        "id": "SBMENU5940",
+                        "label": "KOSTRA ",
+                        "sortCode": "0000000600"
+                    }
+                ],
+                [
+                    {
+                        "id": "os",
+                        "label": "Public sector",
+                        "sortCode": "Public sector"
+                    },
+                    {
+                        "id": "os01",
+                        "label": "KOSTRA - Municipality-State-Reporting",
+                        "sortCode": "KOSTRA - Municipality-State-Reporting"
+                    },
+                    {
+                        "id": "kostrahoved",
+                        "label": "KOSTRA",
+                        "sortCode": "KOSTRA"
+                    },
+                    {
+                        "id": "SBMENU10421",
+                        "label": "Local administration of agricultural areas",
+                        "sortCode": "0000810000"
+                    }
+                ]
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/14733?lang=en"
+                },
+                {
+                    "rel": "alternate",
+                    "hreflang": "no",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/14733?lang=no"
+                },
+                {
+                    "rel": "metadata",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/14733/metadata?lang=en"
+                },
+                {
+                    "rel": "data",
+                    "hreflang": "en",
+                    "href": "https://data.ssb.no/api/pxwebapi/v2/tables/14733/data?lang=en&outputFormat=json-stat2"
+                }
+            ]
+        }
+    ],
+    "page": {
+        "pageNumber": 1,
+        "pageSize": 20,
+        "totalElements": 3795,
+        "totalPages": 190,
+        "links": [
+            {
+                "rel": "next",
+                "hreflang": "en",
+                "href": "https://data.ssb.no/api/pxwebapi/v2/tables/?lang=en&pagesize=20&pageNumber=2"
+            },
+            {
+                "rel": "last",
+                "hreflang": "en",
+                "href": "https://data.ssb.no/api/pxwebapi/v2/tables/?lang=en&pagesize=20&pageNumber=190"
+            }
+        ]
+    },
+    "links": [
+        {
+            "rel": "self",
+            "hreflang": "en",
+            "href": "https://data.ssb.no/api/pxwebapi/v2/tables/?lang=en&pagesize=20&pageNumber=1"
+        }
+    ]
+}

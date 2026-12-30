@@ -1,0 +1,33 @@
+:root{color-scheme:light;--surface:#fff;--plane:#f9f9f9;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--axis:#c2c2c2;--blue:#257de0;--wash:#cce3fd;--wash2:#e8f2fe;--quiet:#d4d4d4}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--surface:#191919;--plane:#0b0b0b;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--blue:#338ced;--wash:#0e3d7e;--wash2:#10253f;--quiet:#474747}}
+*{box-sizing:border-box}html{scrollbar-gutter:stable}
+body{margin:0;padding:24px 32px 90px;background:var(--plane);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1{margin:0;font-size:26px}h2{font-size:18px;margin:0 0 4px}
+header p{margin:4px 0 18px;color:var(--ink2);max-width:75ch}footer{margin-top:20px;color:var(--ink2);font-size:12px}
+a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
+:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.muted{color:var(--ink2)}.num{font-variant-numeric:tabular-nums;color:var(--ink2)}
+.card{background:var(--surface);border:1px solid var(--grid);border-radius:8px}
+svg text{fill:var(--ink);font-size:12px}svg text.muted{fill:var(--ink2)}
+#tip{position:fixed;z-index:9;pointer-events:none;max-width:340px;padding:8px 10px;background:var(--surface);border:1px solid var(--axis);border-radius:6px;box-shadow:0 4px 14px #0003;font-size:13px}
+#tip b{display:block}#tip span{color:var(--ink2);display:block}
+#switcher{position:fixed;z-index:8;bottom:18px;left:50%;transform:translateX(-50%);display:flex;align-items:center;background:#191919;color:#fff;border:2px solid #fff;border-radius:99px;box-shadow:0 4px 18px #0006}
+#switcher button{padding:9px 18px}#switcher span{min-width:190px;text-align:center}
+ul.tables{list-style:none;margin:0;padding:0}ul.tables li{padding:7px 0;border-bottom:1px solid var(--grid)}ul.tables small{display:block;color:var(--ink2)}
+/* A */
+.a{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px}.a aside{padding:14px;height:640px;overflow:auto}
+.crumbs{margin-bottom:8px}.crumbs button{padding:2px 0;text-decoration:underline}.crumbs button:disabled{color:var(--ink);text-decoration:none;font-weight:600;cursor:default}
+.map{position:relative;height:640px}.map .outer{position:absolute;overflow:hidden;background:var(--wash2);border-radius:4px;padding:0}
+.map .outer:hover{outline:2px solid var(--blue)}.map .inner{position:absolute;background:var(--wash);border-radius:2px;overflow:hidden;font-size:11px;padding:2px 4px;line-height:1.2}
+.map .title{position:absolute;inset:3px 6px auto;font-weight:600;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.map .title i{font-weight:400;font-style:normal;color:var(--ink2)}
+/* B */
+.b input{width:100%;padding:12px 14px;font:inherit;font-size:16px;border:1px solid var(--axis);border-radius:8px;background:var(--surface);color:var(--ink);margin-bottom:12px}
+.cols{display:flex;height:560px;overflow-x:auto}.col{flex:0 0 250px;overflow:auto;border-right:1px solid var(--grid);padding:6px}.col.wide{flex:1 0 340px}
+.col>button{display:grid;grid-template-columns:1fr auto;gap:8px;width:100%;padding:6px 8px;border-radius:5px}.col>button:hover{background:var(--wash2)}.col>button[aria-pressed=true]{background:var(--wash)}
+.detail{flex:0 0 320px;padding:14px;overflow:auto}.detail .path{display:block;padding:6px 0;border-bottom:1px solid var(--grid);width:100%;text-decoration:underline}
+/* C */
+.c{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}.group{padding:10px 12px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start}
+.group[aria-pressed=true]{outline:2px solid var(--blue)}.group strong{display:block}.group svg{display:block;margin-top:8px}.group circle{fill:var(--quiet)}.group circle.on{fill:var(--blue)}
+.say{position:sticky;top:0;z-index:2;padding:12px 14px;margin-bottom:12px;font-size:16px}
+/* D */
+.d{padding:14px}.d .row{cursor:pointer}.d .row:hover .hit{fill:var(--wash2)}.d .hit{fill:transparent}.d .area{fill:var(--blue)}.d .grid{stroke:var(--grid)}.d .span{stroke:var(--blue);stroke-width:4;stroke-linecap:round}

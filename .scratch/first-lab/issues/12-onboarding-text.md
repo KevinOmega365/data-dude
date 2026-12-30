@@ -17,3 +17,4 @@ Earlier answers already promise that the text covers:
 - The tested kind version, pausing, and what clean-up leaves behind ([lab layout](08-lab-layout.md)).
 - Forgetting to load a changed image runs old code, real deployments use a unique tag per version, the `kind load` workaround, and the optional page preview ([development loop](11-development-loop.md)).
 - Testing a changed Step before loading it, and that real deployments often leave tests out of the image ([testing](13-testing-beyond-dbt.md)).
+- What to have free, how to see actual use, unenforced volume sizes, removing leftover images, and what to do when memory runs out ([memory and disk](14-laptop-budget.md)).

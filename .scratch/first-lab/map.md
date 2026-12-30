@@ -32,6 +32,7 @@ A spec, ready for `/to-tickets`, for the first **Lab**: one end-to-end path from
 - [Which dbt models turn the raw pages into what the overview needs?](issues/10-dbt-models.md): one cleaning model and four final ones (SSB tables, their Paths, the tree of Paths with counts, and the catalogue with its fetch time); a Path is identified by its folder IDs joined with slashes; a small set of dbt tests.
 - [How do you change one step and see the result quickly?](issues/11-development-loop.md): rebuild, load and rerun the Job with the same plain commands and a fixed `dev` tag; the page also has an optional live preview on the laptop, which clears its cache at every start.
 - [What is tested beyond dbt, and how are the tests run?](issues/13-testing-beyond-dbt.md): a few tests of the fetch rules and the page's data logic, run with one Docker command per image; a person checks the whole lab by following the README; no GitHub Actions.
+- [How much memory and disk may the lab use?](issues/14-laptop-budget.md): 4 GB of memory for Docker and 10 GB of free disk, to be checked by the first build; every container has a memory request and limit; a label lets clean-up remove only our leftover images.
 
 ## Not yet specified
 

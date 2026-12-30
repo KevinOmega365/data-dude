@@ -25,10 +25,11 @@ A spec, ready for `/to-tickets`, for the first **Lab**: one end-to-end path from
 - [How do dbt and Observable Framework run in a cluster?](issues/03-dbt-and-observable-in-a-cluster.md): both run as Jobs and nginx serves the built site; dbt needs a pinned, open-source version, and Observable Framework is supported but no longer the maintainers' focus.
 - [Do we keep Observable Framework?](issues/09-keep-observable-framework.md): yes, pinned to 1.13.4, as a quick way to something visible; D3 code goes in plain JavaScript modules so it can outlive Framework.
 - [What do we fetch, and what happens when we fetch again?](issues/04-fetching.md): the active tables in English, in pages of 500 kept exactly as received; each run replaces the last, but only if the whole fetch succeeded.
+- [Which storage does the first lab use, and for what?](issues/05-storage-choice.md): Postgres 18 only, holding raw pages and dbt's results; dbt Core v1 pinned to 1.12; the page is built from JSON exported at build time.
 
 ## Not yet specified
 
-- The dbt models: how tables, paths and subjects are shaped, given that one table sits under several paths. Depends on the storage choice and on what the overview shows.
+- The dbt models: how tables, paths and subjects are shaped, given that one table sits under several paths. Depends on what the overview shows.
 - The day-to-day development loop: how you change one step and see the result quickly when everything runs in kind. Observable Framework caches data loader output, so new dbt results stay hidden until that cache is cleared.
 - The onboarding text: what the reader does, sees and learns, and in what order.
 - Testing: what is checked, and where.

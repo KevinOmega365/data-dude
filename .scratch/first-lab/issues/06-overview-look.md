@@ -12,7 +12,7 @@ What does a person see and do on the page that gives an overview of what SSB pub
 Raised by the SSB API research:
 
 - Are tables counted by `subjectCode` (misses Immigration and Svalbard) or by path (counts many tables more than once)?
-- The full catalogue is 7,847 tables if discontinued ones are included.
+- Only the 3,795 active tables are shown; discontinued ones are not fetched. Decided in [What do we fetch, and what happens when we fetch again?](04-fetching.md).
 
 Raised by [Do we keep Observable Framework?](09-keep-observable-framework.md):
 

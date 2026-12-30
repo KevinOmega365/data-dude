@@ -17,3 +17,8 @@ Raised by the storage research:
 
 - To test before relying on it: can Framework's browser DuckDB read Parquet written by DuckDB 2.0, and what does a second pod see when it opens a DuckDB file already in use?
 - Is sharing one `ReadWriteOnce` volume between pods acceptable, given that it hides a problem on clusters with several nodes?
+
+Raised by [What do we fetch, and what happens when we fetch again?](04-fetching.md):
+
+- The storage has to hold about 8 raw JSON pages, unchanged, in a form dbt can unpack.
+- How does a new fetch replace the old pages all at once, so that a failed fetch leaves the previous data in place?

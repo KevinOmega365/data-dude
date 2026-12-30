@@ -24,6 +24,7 @@ A spec, ready for `/to-tickets`, for the first **Lab**: one end-to-end path from
 - [How do Postgres, DuckDB and Parquet fit with dbt and Observable in kind?](issues/02-storage-options.md): all are workable; Postgres teaches the most Kubernetes, DuckDB is the smallest setup, and Parquet is the simplest hand-off to Observable Framework.
 - [How do dbt and Observable Framework run in a cluster?](issues/03-dbt-and-observable-in-a-cluster.md): both run as Jobs and nginx serves the built site; dbt needs a pinned, open-source version, and Observable Framework is supported but no longer the maintainers' focus.
 - [Do we keep Observable Framework?](issues/09-keep-observable-framework.md): yes, pinned to 1.13.4, as a quick way to something visible; D3 code goes in plain JavaScript modules so it can outlive Framework.
+- [What do we fetch, and what happens when we fetch again?](issues/04-fetching.md): the active tables in English, in pages of 500 kept exactly as received; each run replaces the last, but only if the whole fetch succeeded.
 
 ## Not yet specified
 
@@ -38,5 +39,6 @@ A spec, ready for `/to-tickets`, for the first **Lab**: one end-to-end path from
 - Deploying to Azure: interesting later, but local development comes first. It only guides choices here.
 - Schedules and orchestrators (CronJobs, Airflow, Dagster): the first lab is run by hand.
 - A pattern for later labs to copy: nothing is fixed past the first lab, because what is worth copying is easier to see once a second lab exists. Decided in [Do we keep Observable Framework?](issues/09-keep-observable-framework.md).
+- Discontinued tables and catalogue history: left out to keep the first lab simple and stateless. Decided in [What do we fetch, and what happens when we fetch again?](issues/04-fetching.md).
 - A showcase visualization of SSB and Norway: a long-term goal whose meaning is still open.
 - Labs after the first, including loading the statistics inside the tables: each gets its own map.

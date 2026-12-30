@@ -29,10 +29,11 @@ A spec, ready for `/to-tickets`, for the first **Lab**: one end-to-end path from
 - [What should the overview of SSB look like?](issues/06-overview-look.md): a zoomable treemap with a table list, plus a panel showing every place a table is filed; tables are counted by path, once per folder; D3 does the treemap only.
 - [How do the steps run and hand over to each other in kind?](issues/07-running-the-steps.md): three Jobs started with plain `kubectl` that fail fast and hand over through Postgres; nginx serves the built site from a shared volume, reached with port-forward.
 - [What does the first lab look like in the repo, and how do you start it?](issues/08-lab-layout.md): `labs/ssb-overview/` with one folder per part, in namespace `ssb-overview` of a kind cluster `data-dude`; needs only Git, Docker, kind and kubectl, and can be paused or fully removed.
+- [Which dbt models turn the raw pages into what the overview needs?](issues/10-dbt-models.md): one cleaning model and four final ones (SSB tables, their Paths, the tree of Paths with counts, and the catalogue with its fetch time); a Path is identified by its folder IDs joined with slashes; a small set of dbt tests.
 
 ## Not yet specified
 
-- Testing: what is checked, and where.
+- Testing beyond dbt: what is checked in the Python code, the page and the lab as a whole, and where. The dbt tests are decided.
 - Laptop budget: how much memory and disk the whole lab may use.
 
 ## Out of scope

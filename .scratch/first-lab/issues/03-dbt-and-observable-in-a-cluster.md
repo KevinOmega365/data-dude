@@ -3,7 +3,7 @@
 Type: research
 Status: resolved
 Blocked by: none
-Map: [The first lab and the pattern for later labs](../map.md)
+Map: [The first lab](../map.md)
 
 ## Question
 

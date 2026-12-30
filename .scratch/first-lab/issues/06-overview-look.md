@@ -3,7 +3,7 @@
 Type: prototype
 Status: open
 Blocked by: 01
-Map: [The first lab and the pattern for later labs](../map.md)
+Map: [The first lab](../map.md)
 
 ## Question
 
@@ -13,3 +13,7 @@ Raised by the SSB API research:
 
 - Are tables counted by `subjectCode` (misses Immigration and Svalbard) or by path (counts many tables more than once)?
 - The full catalogue is 7,847 tables if discontinued ones are included.
+
+Raised by [Do we keep Observable Framework?](09-keep-observable-framework.md):
+
+- How much D3 does the first page use? The first lab does not have to use it heavily.

@@ -3,7 +3,7 @@
 Type: grilling
 Status: open
 Blocked by: 01, 02, 03, 09
-Map: [The first lab and the pattern for later labs](../map.md)
+Map: [The first lab](../map.md)
 
 ## Question
 

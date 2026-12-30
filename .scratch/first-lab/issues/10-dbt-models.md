@@ -18,3 +18,7 @@ Raised by [What should the overview of SSB look like?](06-overview-look.md):
 Raised by [What does the SSB catalogue API give us, and what are its limits?](01-ssb-catalogue-api.md):
 
 - Table 04197 has the update date `0003-10-13`. Is it cleaned, kept or flagged?
+
+Raised by [How do the steps run and hand over to each other in kind?](07-running-the-steps.md):
+
+- The page shows when its data was fetched. How does the fetch time get from the raw pages to the final tables?

@@ -74,7 +74,7 @@ Every record has `id`, `label`, `description`, `sortCode`, `updated`, `firstPeri
 - **`category`** is always `public`, and **`source`** always `Statistics Norway`, so neither is useful for an overview.
 - **`timeUnit`**: Annual 6,547, Quarterly 525, Other 486, Monthly 284, Weekly 5.
 - **`updated`** has one bad value: table 04197 says `0003-10-13T08:00:00Z`. Tools that store nanosecond timestamps cannot represent that year. The next oldest is 1997.
-- **`firstPeriod` and `lastPeriod`** are text in mixed formats: `2015`, `2009K1`, `2006M01`, `2009U01`, `2001-2005`, `2001/2002`, `2006 Revidert` and others.
+- **`firstPeriod` and `lastPeriod`** are text in mixed formats: `2015`, `2009K1`, `2006M01`, `2009U01`, `1821-1825`, `2022/2023`, `2006 Revidert` and others.
 - **`links`** take about a quarter of the download (3.4 MB) and can be rebuilt from the ID.
 - **Stray spaces** appear in 338 table labels and 54 folder labels.
 
